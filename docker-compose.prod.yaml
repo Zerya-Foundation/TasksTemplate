@@ -1,6 +1,6 @@
 services:
   traefik:
-    image: docker.io/traefik:v3.7@sha256:6b9cbca6fac42ab0075f5437d8dc1685cfd188626d8d515839ea94f8b6271c42
+    image: docker.io/traefik:v3.7@sha256:6f1ea4f510932c13f4ee3fbdefcf84973a9bf0a1d9ac077433d8cd8666bfca93
     container_name: traefik
     restart: always
     command:
